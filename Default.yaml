@@ -1,6 +1,6 @@
 mode: rule
 log-level: error
-ipv6: false
+ipv6: true
 tcp-concurrent: true
 
 # Intercept DNS traffic on port 53 inside Mihomo TUN.
@@ -30,8 +30,7 @@ sniffer:
 dns:
   enable: true
   enhanced-mode: fake-ip
-  #respect-rules: true
-  ipv6: false
+  ipv6: true
   use-hosts: true
   use-system-hosts: true
   fake-ip-filter:
