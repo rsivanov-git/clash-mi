@@ -1,5 +1,8 @@
 mode: rule
 log-level: error
+ipv6: true
+unified-delay: true
+tcp-concurrent: true
 
 # Intercept DNS traffic on port 53 inside Mihomo TUN.
 tun:
@@ -10,13 +13,11 @@ tun:
 hosts:
   ntc.party: 130.255.77.28
 
-#ipv6: true
-
 dns:
   enable: true
   enhanced-mode: fake-ip
-  prefer-h3: false
-  ipv6: false
+  respect-rules: true
+  ipv6: true
   use-hosts: true
   use-system-hosts: true
   default-nameserver:
@@ -25,9 +26,6 @@ dns:
     - system
   direct-nameserver:
     - system
-  nameserver-policy:
-    "+.lan": system
-    "geosite:connectivity-check": system
   fake-ip-filter:
     - "*.lan"
     - geosite:connectivity-check
@@ -130,6 +128,9 @@ rules:
   # Russia
   - GEOSITE,category-ru,DIRECT
   - GEOIP,RU,DIRECT,no-resolve
+
+  # Block QUIC / HTTP3
+  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
 
   # Everything else
   - MATCH,proxy
