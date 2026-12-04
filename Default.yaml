@@ -10,7 +10,7 @@ tun:
 hosts:
   ntc.party: 130.255.77.28
 
-ipv6: true
+#ipv6: true
 
 dns:
   enable: true
