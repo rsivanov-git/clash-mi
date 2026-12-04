@@ -21,6 +21,8 @@ dns:
   use-system-hosts: true
   default-nameserver:
     - system
+  proxy-server-nameserver:
+    - https://1.1.1.1/dns-query  
   fake-ip-filter:
     - "*.lan"
     - geosite:connectivity-check
