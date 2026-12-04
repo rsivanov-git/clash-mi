@@ -14,7 +14,6 @@ ipv6: true
 
 dns:
   enable: true
-  ipv6: true
   enhanced-mode: fake-ip
 #  nameserver-policy:
 #    "+.ts.net": "ts://tailscale"
