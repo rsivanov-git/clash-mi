@@ -131,6 +131,7 @@ rules:
   - DOMAIN-SUFFIX,appsflyersdk.com,DIRECT
   - DOMAIN-SUFFIX,softtravel.tech,DIRECT
   - DOMAIN-SUFFIX,alfaonline.org,DIRECT
+  - DOMAIN-SUFFIX,edna.id,DIRECT
   
   # Russia
   - GEOSITE,category-ru,DIRECT
